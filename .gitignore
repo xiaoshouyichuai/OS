@@ -1,0 +1,8 @@
+.vscode
+build
+*.txt
+fpga.log
+fpga2.log
+fpga3.log
+fpga4.log
+fpga5.log
